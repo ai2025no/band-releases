@@ -1,0 +1,9 @@
+{
+  "version": "0.19",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.19.zip",
+  "notes": "Bånd oppdaterer seg nå selv. Se Din side → Oppdateringer.",
+  "minNative": "0.19",
+  "checksum": "e3e947d082f574a7cb3ded91fdd2f14ff1a922c2d681071b806af3c5f73fcd13",
+  "bytes": 6512987,
+  "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk"
+}
