@@ -1,9 +1,9 @@
 {
-  "version": "0.19",
-  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.19.zip",
-  "notes": "Bånd oppdaterer seg nå selv. Se Din side → Oppdateringer.",
-  "minNative": "0.19",
-  "checksum": "e3e947d082f574a7cb3ded91fdd2f14ff1a922c2d681071b806af3c5f73fcd13",
-  "bytes": 6512987,
+  "version": "0.20",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.20.zip",
+  "notes": "Kart over folka dine (nå og hvor de bor), prosjekter med oppgaver, plan, budsjett og maler, minner med bilder, video og tagger, tid fra samtaler og meldinger, zoom-kalender og tale som virker.",
+  "minNative": "0.20",
+  "checksum": "451d287350e5ff1339224a18c6498185b8ea32d06016e8bbd6cd7828fbc9fd67",
+  "bytes": 6582510,
   "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk"
 }
