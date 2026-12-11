@@ -1,9 +1,9 @@
 {
-  "version": "0.21",
-  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.21.zip",
-  "notes": "Høydepunkter-film for uka, måneden og året med tall, grafer og bilder. Logg tid i timer eller dager, turer over flere dager, fri tekst som «5 timer» eller «3 dager», og endre det du har logget. Ny Innsikt med grafer.",
+  "version": "0.22",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.22.zip",
+  "notes": "Fortell Bånd: snakk eller skriv fritt, Bånd sorterer i logg, påminnelser, livshendelser, gaveideer og mål. Fri tid med linjal og klokkeslett. Felles mål, livshendelser med oppfølging, mønstre og høydepunkt-filmer med folka bak tallene.",
   "minNative": "0.20",
-  "checksum": "70d1ce8ffb7520119d53e79df3ebcc85971a4b317339e3f05504d0964103b613",
-  "bytes": 6604962,
+  "checksum": "17c628ce58c4290b1a4c73156f01be537762d4b966fa871c2a5f9fc38e74f0f9",
+  "bytes": 6641640,
   "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk"
 }
