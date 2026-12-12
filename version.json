@@ -1,12 +1,12 @@
 {
-  "version": "0.24",
-  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.24.zip",
-  "notes": "Hent mange kontakter fra telefonen på en gang, med bursdager og bilder. «Du ligger etter med» i Innsikt viser hvem, hvor mye og hvor lenge. Ny graf over pausene mellom dere på personsiden. Ryddigere kalender uten mørke felt, og uka viser det du har logget. Ny versjon tas i bruk når du åpner Bånd igjen, og nye app-versjoner installeres rett i appen.",
+  "version": "0.25",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.25.zip",
+  "notes": "«Neste gang»: skriv ned det du vil ta opp, og se det når du ringer. Bånd spør hvordan samtalen gikk etterpå. «Utviklingen» i Innsikt viser uke for uke hvor mange du ligger etter med. Sikkerhetskopi med bilder og passord, og enkel flytting til ny telefon. Med app 0.25 slår Bånd nummeret selv, gjør avtaler fra telefonkalenderen til «møttes», lagrer kopien i Google Drive og gir deg en widget på hjemskjermen.",
   "minNative": "0.23",
-  "checksum": "34921ad90867f902bef933fb1b021eb140bdac057b14eede1afc293b4b13a141",
-  "bytes": 6687933,
+  "checksum": "361cd08fab07f6cf755b415fd17b08d92168adca00d60d7ed7d67d46b734d851",
+  "bytes": 6727218,
   "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk",
-  "apkVersion": "0.24",
-  "apkChecksum": "e6065a2b84acc428dfc20ae1b2d358867f9e8d48b1d5495a928fc118f2d59e51",
-  "apkBytes": 8698990
+  "apkVersion": "0.25",
+  "apkChecksum": "fe3d14fe310cc9f6f6da2aaeb9a36d6168aaa38c27b41abcafd6587c64716e28",
+  "apkBytes": 8855340
 }
