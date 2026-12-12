@@ -1,9 +1,12 @@
 {
-  "version": "0.23",
-  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.23.zip",
-  "notes": "Ekte varsler på telefonen: bursdager og datoer en uke før med gaveideer, oppfølging, avtaler, mål og en kort morgenoversikt – med stille timer og et tak per uke. Lås med fingeravtrykk. Bryllupsdager, minnedager og jubileer. Gavehistorikk som advarer før du gir det samme. Månedsrapport i Innsikt. Nytt oppsett: dine fem viktigste, rytme og utseende. Fortell Bånd lærer hvem «mamma» er.",
+  "version": "0.24",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.24.zip",
+  "notes": "Hent mange kontakter fra telefonen på en gang, med bursdager og bilder. «Du ligger etter med» i Innsikt viser hvem, hvor mye og hvor lenge. Ny graf over pausene mellom dere på personsiden. Ryddigere kalender uten mørke felt, og uka viser det du har logget. Ny versjon tas i bruk når du åpner Bånd igjen, og nye app-versjoner installeres rett i appen.",
   "minNative": "0.23",
-  "checksum": "c70e89d6e2f66378ee65f5ecdacf6162a89b30eeb30faa1277067534c59587da",
-  "bytes": 6667050,
-  "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk"
+  "checksum": "34921ad90867f902bef933fb1b021eb140bdac057b14eede1afc293b4b13a141",
+  "bytes": 6687933,
+  "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk",
+  "apkVersion": "0.24",
+  "apkChecksum": "e6065a2b84acc428dfc20ae1b2d358867f9e8d48b1d5495a928fc118f2d59e51",
+  "apkBytes": 8698990
 }
