@@ -1,9 +1,9 @@
 {
-  "version": "0.22",
-  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.22.zip",
-  "notes": "Fortell Bånd: snakk eller skriv fritt, Bånd sorterer i logg, påminnelser, livshendelser, gaveideer og mål. Fri tid med linjal og klokkeslett. Felles mål, livshendelser med oppfølging, mønstre og høydepunkt-filmer med folka bak tallene.",
-  "minNative": "0.20",
-  "checksum": "17c628ce58c4290b1a4c73156f01be537762d4b966fa871c2a5f9fc38e74f0f9",
-  "bytes": 6641640,
+  "version": "0.23",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.23.zip",
+  "notes": "Ekte varsler på telefonen: bursdager og datoer en uke før med gaveideer, oppfølging, avtaler, mål og en kort morgenoversikt – med stille timer og et tak per uke. Lås med fingeravtrykk. Bryllupsdager, minnedager og jubileer. Gavehistorikk som advarer før du gir det samme. Månedsrapport i Innsikt. Nytt oppsett: dine fem viktigste, rytme og utseende. Fortell Bånd lærer hvem «mamma» er.",
+  "minNative": "0.23",
+  "checksum": "c70e89d6e2f66378ee65f5ecdacf6162a89b30eeb30faa1277067534c59587da",
+  "bytes": 6667050,
   "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band.apk"
 }
