@@ -1,0 +1,12 @@
+{
+  "version": "0.28",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.28.zip",
+  "notes": "Viktig: avtaler du la inn selv, kunne flytte seg én dag fram hver gang appen ble åpnet. Det er rettet, og Bånd ber deg se over dem. Nytt: e-post, adresse og sosiale medier på hver person, egen Bilder-fane, og knapper som følger det som skjer akkurat nå. Klarere grafer og mer statistikk om når og hvor dere ses. Velg hvilke kalendere Bånd skal lese (krever den nye appen). «Vil ha tak i deg» samler tapte anrop og beskjeder på I dag. Flytt en avtale i tre trykk, og endre eller slett oppgaver. Fjerner du noen, slettes alt om dem. På PC får Bånd et eget oppsett.",
+  "minNative": "0.28",
+  "checksum": "4823cb24d26c096ed70d15ce5d0f0d51874f5684e67adfe906062db21b5ec0d5",
+  "bytes": 7496069,
+  "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band-ny.apk",
+  "apkVersion": "0.28",
+  "apkChecksum": "98c0877e6e0b1d45cd439de8d5a25185e66ec8eecf56d5d2959f2df05af58d32",
+  "apkBytes": 7693131
+}
