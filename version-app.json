@@ -1,12 +1,15 @@
 {
-  "version": "0.30",
-  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.30.zip",
-  "notes": "Nytt: hold inne på en person, avtale, oppgave eller et minne for å få de valgene som passer akkurat der. På PC virker høyreklikk og tastatur. «Fortell Bånd» forstår mye mer: når noe skjedde, hva som ikke ble noe av, avtaler som er avlyst eller flyttet, og hvem du mener når to heter det samme. Folkene rundt dem du kjenner, som barn og partner, kan huskes på personsiden. Julehilsener kan tas én etter én. Gaver viser hva du har gitt og fått. Har noen gått bort, slutter Bånd å minne deg om dem, og du kan velge en stille minnedag. Rettet: turer over flere dager, avtaler over midnatt, årstall i loggen, og at Bånd foreslo å ringe folk uten nummer.",
+  "version": "0.31",
+  "url": "https://raw.githubusercontent.com/ai2025no/band-releases/main/bundle-0.31.zip",
+  "notes": "Nytt: alle de 35 bildene dine er på plass, med egne bilder for morgen, dag, kveld og natt, sommer og vinter. Sikrere oppdateringer: den nye appen godtar bare oppdateringer med Bånds egen signatur. Siden der folk kan legge igjen beskjed når du ikke svarer er på nett, og ligger i det ferdige svaret ditt. Venner på Bånd er bygget og åpner når tjeneren er startet.",
   "minNative": "0.28",
-  "checksum": "795a57f509273d79d03a22698616cde64e0ce397457a1a09dcd9ebf7ee3ed697",
-  "bytes": 7551944,
+  "checksum": "f6d4b63ca2c44307a418cb0a355c7a934407b3823641e598a98ecc334d92d260",
+  "bytes": 8698400,
   "apk": "https://raw.githubusercontent.com/ai2025no/band-releases/main/Band-ny.apk",
-  "apkVersion": "0.28",
-  "apkChecksum": "98c0877e6e0b1d45cd439de8d5a25185e66ec8eecf56d5d2959f2df05af58d32",
-  "apkBytes": 7693131
+  "apkVersion": "0.31",
+  "apkChecksum": "61cdd101a603b05c841028580ca584a35af70755356be56a338ec464d69696c7",
+  "apkBytes": 8907521,
+  "nr": 1,
+  "signed": "eyJ2ZXJzaW9uIjoiMC4zMSIsInVybCI6Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9haTIwMjVuby9iYW5kLXJlbGVhc2VzL21haW4vYnVuZGxlLTAuMzEuemlwIiwibm90ZXMiOiJOeXR0OiBhbGxlIGRlIDM1IGJpbGRlbmUgZGluZSBlciBww6UgcGxhc3MsIG1lZCBlZ25lIGJpbGRlciBmb3IgbW9yZ2VuLCBkYWcsIGt2ZWxkIG9nIG5hdHQsIHNvbW1lciBvZyB2aW50ZXIuIFNpa3JlcmUgb3BwZGF0ZXJpbmdlcjogZGVuIG55ZSBhcHBlbiBnb2R0YXIgYmFyZSBvcHBkYXRlcmluZ2VyIG1lZCBCw6VuZHMgZWdlbiBzaWduYXR1ci4gU2lkZW4gZGVyIGZvbGsga2FuIGxlZ2dlIGlnamVuIGJlc2tqZWQgbsOlciBkdSBpa2tlIHN2YXJlciBlciBww6UgbmV0dCwgb2cgbGlnZ2VyIGkgZGV0IGZlcmRpZ2Ugc3ZhcmV0IGRpdHQuIFZlbm5lciBww6UgQsOlbmQgZXIgYnlnZ2V0IG9nIMOlcG5lciBuw6VyIHRqZW5lcmVuIGVyIHN0YXJ0ZXQuIiwibWluTmF0aXZlIjoiMC4yOCIsImNoZWNrc3VtIjoiZjZkNGI2M2NhMmM0NDMwN2E0MThjYjBhMzU1YzdhOTM0NDA3YjM4MjM2NDFlNTk4YTk4ZWNjMzM0ZDkyZDI2MCIsImJ5dGVzIjo4Njk4NDAwLCJhcGsiOiJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vYWkyMDI1bm8vYmFuZC1yZWxlYXNlcy9tYWluL0JhbmQtbnkuYXBrIiwiYXBrVmVyc2lvbiI6IjAuMzEiLCJhcGtDaGVja3N1bSI6IjYxY2RkMTAxYTYwM2IwNWM4NDEwMjg1ODBjYTU4NGEzNWFmNzA3NTUzNTZiZTU2YTMzOGVjNDY0ZDY5Njk2YzciLCJhcGtCeXRlcyI6ODkwNzUyMSwibnIiOjEsInZlbm5lciI6IiJ9",
+  "signature": "MEQCIArtoOqcPAAq/W5kPwiTOIlqGqg4+Jk1S6y4JeGpnuLwAiA1X7wLOUHEmqWuIwlDvva/dmLVt+CcykKNk3zeAmQN0g=="
 }
